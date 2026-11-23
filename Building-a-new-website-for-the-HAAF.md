@@ -8,7 +8,7 @@ The current website (`haaf.uk`) was built on WordPress many years ago and is hos
 
 1. **Security Update Fatigue:** WordPress core, database, and dozens of plugins required weekly monitoring and patching to avoid security breaches.
 2. **High Hosting Costs:** WPEngine hosting incurred recurring monthly expenses that could otherwise go toward vintage aircraft maintenance and aviation fuel.
-3. **Clumsy Content Management:** Built by a legacy developer, the editing workflow was confusing and unintuitive for non-technical volunteers who only wanted to post airshow dates and news.
+3. **Content Management:** Editing workflow can be confusing and unintuitive for non-technical volunteers who only.
 4. **Outdated Design:** The charity board requested a fresh, modern, visual redesign centered on aircraft photography, public appearances, and an easy contact mechanism.
 
 ---
